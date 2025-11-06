@@ -232,7 +232,7 @@ Use the sections below to attach your page screenshots and the related MongoDB d
 
 ### 1) Login Page
 - **Frontend Screenshot**
-    ![alt text](image.png)
+    <img width="1919" height="913" alt="image" src="https://github.com/user-attachments/assets/2c941c71-391e-4358-8fe7-fe42c8be4a01" />
 - **Mongo Structure (User document)**
   ```json
   {
@@ -248,7 +248,7 @@ Use the sections below to attach your page screenshots and the related MongoDB d
 
 ### 2) Signup Page
 - **Frontend Screenshot**
-  ![alt text](image-1.png)
+  <img width="1918" height="839" alt="image-1" src="https://github.com/user-attachments/assets/e9026dff-b255-4bc5-85ea-01abd1d08cf6" />
 - **Mongo Structure (User after signup)**
   ```json
   {
@@ -264,7 +264,7 @@ Use the sections below to attach your page screenshots and the related MongoDB d
 
 ### 3) Products / Home Page
 - **Frontend Screenshot**
-  ![alt text](image-2.png)
+  <img width="1896" height="927" alt="image-2" src="https://github.com/user-attachments/assets/56efd4cb-d093-489f-8553-69b41f342c78" />
 - **Mongo Structure (Reference product used in cart)**
   ```json
   {
@@ -277,7 +277,7 @@ Use the sections below to attach your page screenshots and the related MongoDB d
 
 ### 4) Cart Drawer
 - **Frontend Screenshot**
-    ![alt text](image-3.png)
+    <img width="424" height="910" alt="image-3" src="https://github.com/user-attachments/assets/ba1e77ae-d0bc-4875-a658-81770eb17e94" />
 - **Mongo Structure (Cart document)**
   ```json
   {
@@ -299,7 +299,7 @@ Use the sections below to attach your page screenshots and the related MongoDB d
 
 ### 5) Checkout Form
 - **Frontend Screenshot**
-    ![alt text](image-4.png)
+    <img width="423" height="892" alt="image-4" src="https://github.com/user-attachments/assets/40923480-afac-4bfe-a565-c9ec1a16741b" />
 - **Mongo Structure (Order document created on checkout)**
   ```json
   {
@@ -325,16 +325,16 @@ Use the sections below to attach your page screenshots and the related MongoDB d
   ```
 
 ## My Mongo Db Structure
-![alt text](image-5.png)
+<img width="522" height="145" alt="image-5" src="https://github.com/user-attachments/assets/e732f8c4-c688-4bef-b47d-51a399abd3ee" />
 
 ### 1) User Schema 
-![alt text](image-6.png)
+<img width="1522" height="658" alt="image-6" src="https://github.com/user-attachments/assets/898f6b45-726b-4309-99d9-475a2dd64b33" />
 
 ### 2)Orders Schema
-![alt text](image-7.png)
+<img width="1458" height="666" alt="image-7" src="https://github.com/user-attachments/assets/cc6a8f1a-95cc-4678-97d2-e96007fd2969" />
 
 ### 3)Cart Schema
-![alt text](image-8.png)
+<img width="1478" height="580" alt="image-8" src="https://github.com/user-attachments/assets/3ccfc111-26d3-41ba-89dd-73e4a60d8477" />
 
 ## License
 This project is for learning/demo purposes.
